@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Happiness For You ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<main class="website">
+
+    <!-- ================= HOME PAGE ================= -->
+<section class="page active" id="home">
+
+    <div class="mailbox-wrapper">
+
+        <!-- Dekorasi bagian atas -->
+        <div class="home-decoration decoration-top">
+            <img src="images/bow.png" alt="" class="bow">
+            <img src="images/heart.png" alt="" class="heart-left">
+            <img src="images/heart.png" alt="" class="heart-right">
+        </div>
+
+        <!-- Kucing -->
+        <img
+            src="images/cat welcome.png"
+            class="welcome-cat"
+            alt="Cute cat"
+        >
+
+        <!-- Kotak surat -->
+        <div class="mailbox">
+
+            <div class="mailbox-top">
+                <span>♡</span>
+                <img src="images/flower.png" alt="">
+                <span>♡</span>
+            </div>
+
+            <h1>
+                a little check-in<br>
+                for you <span>♡</span>
+            </h1>
+
+            <div class="home-message">
+                <p>hey, my favorite girl...</p>
+                <p>how are you feeling today?</p>
+            </div>
+
+            <button class="main-button" onclick="showPage('mood')">
+                let's find out! ♡
+            </button>
+
+            <div class="mailbox-bottom">
+                <img src="images/flower.png" alt="">
+                <span>♡</span>
+                <img src="images/flower.png" alt="">
+            </div>
+
+        </div>
+
+        <!-- Dekorasi bagian bawah -->
+        <div class="home-decoration decoration-bottom">
+            <img src="images/flower.png" alt="" class="flower-left">
+            <img src="images/heart.png" alt="" class="heart-bottom">
+            <img src="images/flower.png" alt="" class="flower-right">
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- ================= MOOD PAGE ================= -->
+    <!-- ================= MOOD PAGE ================= -->
+<section class="page" id="mood">
+
+    <div class="mood-card">
+
+        <div class="decor bow bow-top">🎀</div>
+
+        <h2>how are you feeling<br>today? ♡</h2>
+
+        <div class="mood-container">
+
+            <!-- SAD -->
+            <button class="mood-option sad"
+                onclick="selectMood('sad')">
+
+                <span class="mood-heart">♡</span>
+                <img src="images/cat sad.png" alt="Sad cat">
+
+                <h3>I'm sad</h3>
+                <p>Feeling down...</p>
+
+            </button>
+
+            <!-- TIRED -->
+            <button class="mood-option tired"
+                onclick="selectMood('tired')">
+
+                <span class="mood-heart">♡</span>
+                <img src="images/cat tired.png" alt="Tired cat">
+
+                <h3>I'm tired</h3>
+                <p>Need a break...</p>
+
+            </button>
+
+            <!-- HAPPY -->
+            <button class="mood-option okay"
+                onclick="selectMood('okay')">
+
+                <span class="mood-heart">♡</span>
+                <img src="images/cat okay.png" alt="Happy cat">
+
+                <h3>I'm okay</h3>
+                <p>Feeling good!</p>
+
+            </button>
+
+        </div>
+
+        <div class="mood-decoration">
+            <span>✿</span>
+            <span>♡</span>
+            <span>✿</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MOOD MESSAGE PAGE ================= -->
+<section class="page" id="message">
+
+    <div class="message-card">
+
+        <div class="decor bow bow-top">🎀</div>
+
+        <div class="message-decoration">
+            <span>♡</span>
+            <span>✿</span>
+            <span>♡</span>
+        </div>
+
+        <div class="mood-cat-container">
+            <img
+                src="images/cat sad.png"
+                id="mood-cat"
+                alt="Cat expression">
+        </div>
+
+        <h2 id="mood-title"></h2>
+
+        <div class="love-message-box">
+            <p id="mood-text"></p>
+        </div>
+
+        <button class="main-button"
+            onclick="resetHug(); showPage('hug')">
+            do you need a hug? ♡
+        </button>
+
+        <div class="message-flowers">
+            <img src="images/flower.png" alt="">
+            <img src="images/flower.png" alt="">
+        </div>
+
+    </div>
+
+</section>
+    <!-- ================= HUG PAGE ================= -->
+    <section class="page" id="hug">
+
+        <div class="hug-card">
+
+            <div class="decor bow bow-top">🎀</div>
+
+            <h2>do you need a hug, beyy? ♡</h2>
+
+            <div class="hug-scene">
+
+                <div class="hug-cat left-cat">
+                    <img
+                        src="images/kucing_putih.png"
+                        alt="First cat"
+                    >
+                </div>
+
+                <div class="hug-cat right-cat">
+                    <img
+                        src="images/kucing_abu.png"
+                        alt="Second cat"
+                    >
+                </div>
+
+                <div class="hug-hearts">
+                    <span>♡</span>
+                    <span>♥</span>
+                    <span>♡</span>
+                    <span>♥</span>
+                </div>
+
+            </div>
+
+            <div id="hug-choice">
+
+                <button class="hug-button yes-button" onclick="giveHug()">
+                    YES, I NEED A HUG ♡
+                </button>
+
+                <button class="hug-button no-button" onclick="noHug()">
+                    NO, I'M OKAY ♡
+                </button>
+
+            </div>
+
+            <div id="hug-result" class="hidden">
+
+                <h3 id="hug-title"></h3>
+
+                <div class="love-message-box">
+                    <p id="hug-text"></p>
+                </div>
+
+                <button class="main-button" onclick="showPage('smile')">
+                    continue ♡
+                </button>
+
+            </div>
+
+            <div class="hug-decoration">
+                <span>✿</span>
+                <span>♡</span>
+                <span>✿</span>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= SMILE PAGE ================= -->
+    <section class="page" id="smile">
+
+        <div class="smile-card">
+
+            <div class="decor bow bow-top">🎀</div>
+
+            <h2>let's make you smile! ♡</h2>
+
+            <img
+                src="images/kucing senyum.png"
+                class="smile-cat"
+                alt="Smiling cat"
+            >
+
+            <div class="joke-box">
+
+                <div class="joke-decoration">♡ ✿ ♡</div>
+
+                <p id="joke-text">
+                    here's a little surprise for you~
+                </p>
+
+            </div>
+
+            <div class="smile-buttons">
+
+                <button class="main-button" onclick="newJoke()">
+                    another one! ♡
+                </button>
+
+                <button class="secondary-button" onclick="showPage('ending')">
+                    next ♡
+                </button>
+
+            </div>
+
+            <div class="smile-decoration">
+                <span>✿</span>
+                <span>♡</span>
+                <span>✿</span>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= ENDING PAGE ================= -->
+    <section class="page" id="ending">
+
+        <div class="ending-card">
+
+            <div class="decor bow bow-top">🎀</div>
+
+            <div class="ending-decoration">
+                <span>♡</span>
+                <span>✿</span>
+                <span>♡</span>
+            </div>
+
+            <img
+                src="images/kucing hati.png"
+                class="ending-cat"
+                alt="Cat holding a heart"
+            >
+
+            <h2>you're never alone ♡</h2>
+
+            <div class="love-message-box ending-message">
+
+                <p>
+                    whatever happens today,<br>
+                    you still have me by your side.<br>
+                    i'll always be here to support you beyy.
+                </p>
+
+                <h3>i love you, my favorite girl ♡</h3>
+
+                <p class="signature">
+                    - from niko ♡
+                </p>
+
+            </div>
+
+            <button class="main-button" onclick="showPage('home')">
+                close ♡
+            </button>
+
+            <div class="ending-flowers">
+                <img src="images/flower.png" alt="">
+                <img src="images/flower.png" alt="">
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
